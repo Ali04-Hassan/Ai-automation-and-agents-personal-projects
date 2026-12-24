@@ -23,22 +23,22 @@ Welcome to my professional repository featuring production-ready AI agents, n8n 
 - **Key Integrations:** Gmail API, Gemini API, Google Sheets, Notion API.
 - **File:** `AI-Powered Invoice Processing Pipeline.json`
 
-### 4. 📬 Gmail Agentic Workflow
+### 4. 📬 Gmail Agentic Workflow using n8n
 *   **Description:** An intelligent email triage system that automatically parses incoming emails, classifies consumer intent, extracts lead metadata, and creates contextual drafts using Advanced LLMs.
 *   **Key Integrations:** Gmail API, Gemini API, Google Sheets.
 *   **File:** `Gmail Agentic Workflow (1).json`
 
-### 5. 💬 WhatsApp Agentic Workflow
+### 5. 💬 WhatsApp Agentic Workflow using n8n
 *   **Description:** A 24/7 autonomous customer support bot that manages customer queries, processes real-time requests, and routes complex support issues efficiently.
 *   **Key Integrations:** WhatsApp (Green API), LLM Agent Nodes, Webhooks.
 *   **File:** `Wattsapp Agentic Workflow.json`
 
-### 6. 🧠 Knowledge Retrieval & RAG System
+### 6. 🧠 Knowledge Retrieval & RAG System using n8n
 *   **Description:** A context-aware Question & Answering pipeline utilizing vector search to query unstructured internal company documents and provide accurate answers.
 *   **Key Integrations:** Pinecone Vector Database, Gemini Embeddings, n8n Vector Store Nodes.
 *   **File:** `Knowledge Retrieval (Pinecone) 1.json`
 
-### 7. 📊 Automated Lead Scoring System
+### 7. 📊 Automated Lead Scoring System using n8n
 *   **Description:** Automatically rates and scores incoming sales leads based on custom business logic and user interaction data before storing them in a CRM pipeline.
 *   **Key Integrations:** HTTP Request Nodes, Custom JavaScript Logic, Database Connectors.
 *   **File:** `Automated Lead Scoring System using AI Agents.json`
